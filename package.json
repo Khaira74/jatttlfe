@@ -1,0 +1,18 @@
+{
+  "name": "chaibackend",
+  "version": "1.0.0",
+  "description": "a app to deploy",
+  "main": "index.js",
+  "scripts": {
+    "start": "node hlo.js"
+  },
+  "keywords": [
+    "node",
+    "chai"
+  ],
+  "author": "arsh khaira",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
